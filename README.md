@@ -2,7 +2,7 @@
 
 **Humanoid robot with partial autonomy. Occasionally useful.**
 
-Founder of [PVR Labs](https://pvrlabs.xyz), where I build fast, lightweight, self-hosted software for developers and small teams.
+Building lightweight developer tools at [PVR Labs](https://pvrlabs.xyz), with a focus on fast, self-hosted software for developers and small teams.
 
 ---
 
